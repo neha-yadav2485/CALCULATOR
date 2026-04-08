@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calc-wrap">
+    <div class="calc">
+      <div class="calc-header">
+        <div class="calc-expr" id="expr"></div>
+        <div class="calc-display" id="disp">0</div>
+      </div>
+      <div class="calc-grid">
+        <button class="btn btn-ac" onclick="ac()">AC</button>
+        <button class="btn btn-fn" onclick="pct()">%</button>
+        <button class="btn btn-fn" onclick="del()">⌫</button>
+        <button class="btn btn-op" onclick="op('÷')">÷</button>
+ 
+        <button class="btn btn-num" onclick="num('7')">7</button>
+        <button class="btn btn-num" onclick="num('8')">8</button>
+        <button class="btn btn-num" onclick="num('9')">9</button>
+        <button class="btn btn-op" onclick="op('×')">×</button>
+ 
+        <button class="btn btn-num" onclick="num('4')">4</button>
+        <button class="btn btn-num" onclick="num('5')">5</button>
+        <button class="btn btn-num" onclick="num('6')">6</button>
+        <button class="btn btn-op" onclick="op('−')">−</button>
+ 
+        <button class="btn btn-num" onclick="num('1')">1</button>
+        <button class="btn btn-num" onclick="num('2')">2</button>
+        <button class="btn btn-num" onclick="num('3')">3</button>
+        <button class="btn btn-op" onclick="op('+')">+</button>
+ 
+        <button class="btn btn-num btn-zero" onclick="num('0')">0</button>
+        <button class="btn btn-num" onclick="dot()">.</button>
+        <button class="btn btn-eq" onclick="eq()">=</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
