@@ -58,7 +58,6 @@ This project is ideal for beginners who want to practice:
   <img src="calculator-preview.png" alt="Calculator Preview" width="300"/>
 </p>
 
-> 💡 **Tip:** Save your calculator screenshot as **`calculator-preview.png`** and upload it to your repository.
 
 ---
 
