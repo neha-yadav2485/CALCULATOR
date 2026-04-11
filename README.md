@@ -55,7 +55,7 @@ This project is ideal for beginners who want to practice:
 ## 📸 Preview
 
 <p align="center">
-  <img src="calculator-preview.png" alt="Calculator Preview" width="300"/>
+  <img src="CALCULATOR PREVIEW.png" alt="Calculator Preview" width="300"/>
 </p>
 
 
