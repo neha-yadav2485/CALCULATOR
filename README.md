@@ -26,6 +26,9 @@ This project is ideal for beginners who want to practice:
 * **event handling**
 * **responsive UI design**
 
+🔗 **Live Website:**  
+👉 https://calculator-rust-mu-72.vercel.app
+
 ---
 
 ## 🚀 Features
