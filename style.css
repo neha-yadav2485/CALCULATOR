@@ -3,23 +3,23 @@
   margin: 0;
   padding: 0;
 }
- 
+
 body {
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
   background-color: #0f0f1a;
-  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-family: "Segoe UI", system-ui, sans-serif;
 }
- 
+
 .calc-wrap {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 2rem 1rem;
 }
- 
+
 /* ── Calculator shell ── */
 .calc {
   background: #1a1a2e;
@@ -29,38 +29,38 @@ body {
   border: 0.5px solid #2e2e50;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
 }
- 
+
 /* ── Display area ── */
 .calc-header {
   padding: 20px 20px 8px;
   text-align: right;
 }
- 
+
 .calc-expr {
   font-size: 13px;
   color: #666;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   min-height: 20px;
   letter-spacing: 0.5px;
   transition: opacity 0.2s;
 }
- 
+
 .calc-display {
   font-size: 2.8rem;
   font-weight: 500;
   color: #ffffff;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   padding: 4px 0 20px;
   text-align: right;
   word-break: break-all;
   line-height: 1.1;
   transition: transform 0.1s ease;
 }
- 
+
 .calc-display.pop {
   transform: scale(1.04);
 }
- 
+
 /* ── Button grid ── */
 .calc-grid {
   display: grid;
@@ -69,7 +69,7 @@ body {
   padding: 16px;
   background: #111124;
 }
- 
+
 /* ── Base button ── */
 .btn {
   border: none;
@@ -79,39 +79,47 @@ body {
   font-size: 1.1rem;
   font-weight: 500;
   cursor: pointer;
-  transition: transform 0.08s ease, background 0.1s;
+  transition:
+    transform 0.08s ease,
+    background 0.1s;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: inherit;
   outline: none;
 }
- 
+
 .btn:active {
   transform: scale(0.91);
 }
- 
+
 /* Number buttons */
 .btn-num {
   background: #252540;
   color: #e8e8f0;
 }
-.btn-num:hover { background: #2e2e55; }
- 
+.btn-num:hover {
+  background: #2e2e55;
+}
+
 /* Operator buttons (right column) */
 .btn-op {
   background: #5c3d9e;
   color: #d4bcff;
 }
-.btn-op:hover { background: #6e4ab8; }
- 
+.btn-op:hover {
+  background: #6e4ab8;
+}
+
 /* Equals button */
 .btn-eq {
   background: #7c3aed;
   color: #ffffff;
 }
-.btn-eq:hover { background: #8b5cf6; }
- 
+.btn-eq:hover {
+  background: #8b5cf6;
+}
+
 /* AC button */
 .btn-ac {
   background: #1e3a5f;
@@ -119,15 +127,19 @@ body {
   font-size: 0.9rem;
   letter-spacing: 0.5px;
 }
-.btn-ac:hover { background: #244870; }
- 
+.btn-ac:hover {
+  background: #244870;
+}
+
 /* Function buttons (%, ⌫) */
 .btn-fn {
   background: #1e3a5f;
   color: #7ec8e3;
 }
-.btn-fn:hover { background: #244870; }
- 
+.btn-fn:hover {
+  background: #244870;
+}
+
 /* Wide zero button */
 .btn-zero {
   border-radius: 30px;
@@ -136,4 +148,3 @@ body {
   justify-content: flex-start;
   padding-left: 24px;
 }
- 
